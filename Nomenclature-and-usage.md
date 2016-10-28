@@ -3,7 +3,7 @@ The Dependency Handler is implemented in a Singleton Pattern to allow injection 
 
 # Dependency
 
-A Dependency is an object which can be requested by an object. The dependency will be stored in a dictionary, mapped to the specified dependency type. If another object is subscribed for a particular type, all subscriber properties will be updated. A dependency can also be uninstalled by calling the uninstall method of the DependencyHandler. In this case all dependencies will be set to null. It is highly recommended not to uninstall Dependencies if they are replaced by another object, because this will lead to unnecessary overhead. The base class for dependencies is implemented using the IDisposable interface. If the object is disposed, it will check all dependencies for which it is used and, if it is still the installed dependency, deinstall itself.  
+A Dependency is an object which can be requested by a subscriber. The dependency will be stored in a dictionary, mapped to the specified dependency type. If another object is subscribed for a particular type, all subscriber properties will be updated. A dependency can also be uninstalled by calling the uninstall method of the DependencyHandler. In this case all dependencies will be set to null. It is highly recommended not to uninstall Dependencies if they are replaced by another object, because this will lead to unnecessary overhead. The base class for dependencies is implemented using the IDisposable interface. If the object is disposed, it will check all dependencies for which it is used and, if it is still the installed dependency, deinstall itself.  
 
  
 # Subscriber
